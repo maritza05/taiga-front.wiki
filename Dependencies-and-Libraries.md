@@ -1,0 +1,2 @@
+For the taiga frontend requirements check the section 4: _Frontend Installation _ in the website [taiga](https://taigaio.github.io/taiga-doc/dist/setup-development.html#_install_dependencies).
+_In this particular case some problems existed with the most recent nodejs version, checking forums related with the taiga project, the recommended version was v5.11.0, the same used to compile the custom-dashboard module._ 
