@@ -1,4 +1,4 @@
-The file: app/modules/custom-dashboard/custom-dashboard.controller.coffee contains the main code that allows the display of the charts. For change in the series labels one can check in the code the structure to create a chart:
+The file: **app/modules/custom-dashboard/custom-dashboard.controller.coffee** contains the main code that allows the display of the charts. For change in the series labels one can check in the code the structure to create a chart:
 
     `options =
             chart:
@@ -41,3 +41,5 @@ The file: app/modules/custom-dashboard/custom-dashboard.controller.coffee contai
                     color: '#E3ECC8'
                 }
             ]`
+
+Usually is just necessary to modify the option **series**, every element in the series array contains the **name** where you can change the label name. For more info for the charts library you can check the page: [highcharts](https://www.highcharts.com/) the javascript library used to draw the charts.
