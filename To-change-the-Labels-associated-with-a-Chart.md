@@ -43,3 +43,6 @@ The file: **app/modules/custom-dashboard/custom-dashboard.controller.coffee** co
             ]`
 
 Usually is just necessary to modify the option **series**, every element in the series array contains the **name** where you can change the label name. For more info for the charts library you can check the page: [highcharts](https://www.highcharts.com/) the javascript library used to draw the charts.
+
+
+# To localize the options for the appropiate chart is needed to search in the file: **app/modules/custom-dashboard/includes/dashboard-content.jade ** the directive that creates the chart `div(tg-confidence-band-directive id="error-band-chart")` and checking the **id**, the **id** is used in the line usually after the options with a code similar to `Highcharts.chart('error-band-chart', options)` or using the developer tools in chrome or firefox. The **div** that contains the chart usually has the name in the directive similar to` <div tg-burndown-directive id="main-burndown-chart" style="height: 340px;" data-highcharts-chart="172">` the id can be searched on the custom-dashboard.controller.coffee file to get the options.
